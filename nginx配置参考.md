@@ -58,6 +58,11 @@ server {
 		alias $blivechat_path/data/emoticons;
 	}
 
+	location /custom_public {
+		alias $blivechat_path/data/custom_public;
+		add_header Cache-Control no-cache;
+	}
+
 	# 动态API
 	location /api {
 		proxy_pass http://blivechat;
