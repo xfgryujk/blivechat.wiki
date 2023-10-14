@@ -142,7 +142,7 @@ ID：`header`
 
 标签：`yt-live-chat-ticker-renderer`
 
-消息标签：`<yt-live-chat-ticker-paid-message-item-renderer`
+消息标签：`yt-live-chat-ticker-paid-message-item-renderer`
 
 消息头像参考下文
 
