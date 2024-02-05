@@ -63,7 +63,7 @@ ID：`message`
 属性：
 
 * `show-only-header`：只显示头部，不显示内容
-* `blc-price-level`：金额等级，取值从低到高为`1`到`7`。v1.9新增
+* `blc-price-level`：金额等级，取值从低到高为`0`到`7`，`0`为免费礼物。v1.9新增
 
 CSS变量：
 
